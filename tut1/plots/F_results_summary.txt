@@ -1,0 +1,16 @@
+
+=====================================================================================
+FINAL RESULTS SUMMARY
+=====================================================================================
+Metric                         | Euclidean Distance   | Cosine Similarity
+--------------------------------------------------------------------------------------
+Equal Error Rate (EER)         |  11.68 %            |   8.31 %
+Threshold at EER               | 430.2060            |   0.9790
+Decidability Index (d')        |   1.7621            |   1.9257
+Genuine mean / std             | 291.655 / 135.463      | 0.989 / 0.011
+Imposter mean / std            | 703.826 / 301.792      | 0.960 / 0.018
+=====================================================================================
+
+Interpretation:
+- LOWER EER  => better system performance.
+- HIGHER d'  => better separability between genuine and imposter distributions.
